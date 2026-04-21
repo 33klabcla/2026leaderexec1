@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>広島商船高専 アントレコンプ授業 ― 仲間づくりプロジェクト 教育資料</title>
+<style>
+  /* ===== BASE ===== */
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+    max-width: 960px; margin: 0 auto; padding: 28px 36px;
+    color: #1a1a2e; line-height: 1.85; font-size: 15px;
+    background: #f9fafb;
+  }
+  /* ===== TYPOGRAPHY ===== */
+  h1 { color: #1F4E78; border-bottom: 3px solid #1F4E78; padding-bottom: 10px; font-size: 1.75em; margin-top: 0; }
+  h2 { color: #1F4E78; border-left: 6px solid #1F4E78; padding-left: 14px; margin-top: 48px; font-size: 1.35em; }
+  h3 { color: #2E74B5; margin-top: 28px; font-size: 1.1em; border-bottom: 1px dashed #b0c4de; padding-bottom: 4px; }
+  h4 { color: #1F4E78; margin-top: 18px; font-size: 1em; }
+  p { margin: 10px 0; }
+  strong { color: inherit; }
+  em { color: #555; }
+  hr { border: none; border-top: 2px solid #dde4ee; margin: 40px 0; }
+  /* ===== CARDS / BOXES ===== */
+  .card {
+    background: #fff; border: 1px solid #d0dbe8; border-radius: 8px;
+    padding: 20px 24px; margin: 20px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  }
+  .card-navy {
+    background: #1F4E78; color: #fff; border-radius: 8px;
+    padding: 18px 24px; margin: 20px 0;
+  }
+  .card-navy h3, .card-navy h4 { color: #fff; border-bottom-color: rgba(255,255,255,0.3); }
+  .card-green {
+    background: #f0faf4; border-left: 5px solid #1A7F3C;
+    border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 16px 0; color: #1A7F3C;
+  }
+  .card-green h3, .card-green h4 { color: #1A7F3C; border-bottom-color: #a8d5b5; }
+  .card-yellow {
+    background: #fffbea; border-left: 5px solid #e6b800;
+    border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 16px 0;
+  }
+  .card-blue {
+    background: #eef4fb; border-left: 5px solid #2E74B5;
+    border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 16px 0;
+  }
+  /* ===== TABLES ===== */
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; }
+  th { background: #1F4E78; color: #fff; padding: 9px 13px; text-align: left; font-weight: 600; }
+  td { border: 1px solid #ccd6e0; padding: 9px 13px; vertical-align: top; }
+  tr:nth-child(even) td { background: #f2f6fb; }
+  /* ===== SCHEDULE TABLE ===== */
+  .schedule-table th { background: #1F4E78; }
+  .session-num { background: #2E74B5 !important; color: #fff; font-weight: bold; text-align: center; width: 60px; }
+  .session-collab { background: #e8f4e8 !important; }
+  .session-work { background: #fff9e6 !important; }
+  .session-review { background: #fde8e8 !important; }
+  /* ===== SELF EVAL ===== */
+  .eval-scale { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .eval-box {
+    border: 2px solid #2E74B5; border-radius: 6px;
+    padding: 6px 14px; font-size: 13px; font-weight: bold;
+    color: #2E74B5; cursor: pointer; background: #fff;
+    transition: background 0.2s;
+    min-width: 44px; text-align: center;
+  }
+  .eval-box:hover { background: #2E74B5; color: #fff; }
+  .eval-label { font-size: 12px; color: #666; margin-left: 6px; }
+  /* ===== WORKSHEET FIELDS ===== */
+  .ws-field {
+    border: none; border-bottom: 2px solid #b0c4de;
+    width: 100%; font-size: 14px; padding: 6px 4px;
+    background: transparent; font-family: inherit;
+    margin-bottom: 6px; outline: none;
+    color: #1a1a2e;
+  }
+  .ws-field:focus { border-bottom-color: #1F4E78; }
+  .ws-textarea {
+    border: 1px solid #b0c4de; border-radius: 6px;
+    width: 100%; font-size: 14px; padding: 10px 12px;
+    background: #fff; font-family: inherit;
+    min-height: 80px; resize: vertical; outline: none;
+    color: #1a1a2e; margin-bottom: 6px;
+  }
+  .ws-textarea:focus { border-color: #1F4E78; }
+  .field-label { font-size: 13px; color: #555; margin-top: 14px; margin-bottom: 3px; display: block; }
+  /* ===== RUBRIC ===== */
+  .rubric-4 { background: #1A7F3C !important; color: #fff !important; }
+  .rubric-3 { background: #2E74B5 !important; color: #fff !important; }
+  .rubric-2 { background: #e6b800 !important; color: #fff !important; }
+  .rubric-1 { background: #c0392b !important; color: #fff !important; }
+  /* ===== ENTRECOMP BADGE ===== */
+  .badge {
+    display: inline-block; font-size: 11px; padding: 2px 9px;
+    border-radius: 12px; font-weight: bold; margin: 2px;
+  }
+  .badge-blue { background: #2E74B5; color: #fff; }
+  .badge-green { background: #1A7F3C; color: #fff; }
+  .badge-orange { background: #d46b08; color: #fff; }
+  /* ===== PRINT ===== */
+  @media print {
+    body { background: #fff; padding: 10px 16px; }
+    .card { box-shadow: none; }
+    .no-print { display: none; }
+  }
+  /* ===== NAV ===== */
+  .toc { background: #fff; border: 1px solid #d0dbe8; border-radius: 8px; padding: 18px 24px; margin-bottom: 32px; }
+  .toc a { color: #1F4E78; text-decoration: none; display: block; padding: 3px 0; font-size: 14px; }
+  .toc a:hover { text-decoration: underline; }
+  .section-title { font-size: 1.05em; font-weight: bold; margin-top: 12px; margin-bottom: 4px; color: #2E74B5; }
+  /* ===== WATERMARK AREA ===== */
+  .meta-row { display: flex; gap: 16px; flex-wrap: wrap; margin: 12px 0; }
+  .meta-field { flex: 1; min-width: 140px; }
+  /* grid layout for self-eval */
+  .eval-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 700px) { .eval-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<h1>📘 広島商船高専 4年生<br>アントレコンプ × SkillSea 仲間づくりプロジェクト</h1>
+<p><strong>授業副題：</strong>「広島商船高専の未来を自分たちでつくる ― 入学志願者を増やすための起業家的行動」</p>
+<p><em>EntreComp（EU起業家的コンピテンシー）・SkillSea リーダーシップ・Google re:Work（Project Aristotle）の知見を統合した、海事系4年生向けPBL型授業</em></p>
+
+<div class="card-blue">
+  <strong>🟦 本教材の3つの柱</strong>
+  <table style="margin-top:10px;">
+    <tr>
+      <th>フレームワーク</th><th>本授業での役割</th><th>主なテーマ</th>
+    </tr>
+    <tr>
+      <td><strong>EntreComp（EU）</strong></td>
+      <td>起業家的コンピテンシーの教育設計</td>
+      <td>機会の特定・価値創造・実行・省察</td>
+    </tr>
+    <tr>
+      <td><strong>SkillSea（EU）</strong></td>
+      <td>海事リーダーシップ・チームワーク・well-being</td>
+      <td>リーダーシップ・多様性・コンフリクト・コミュニケーション</td>
+    </tr>
+    <tr>
+      <td><strong>Google re:Work</strong></td>
+      <td>チームの心理的安全性・最強チームの条件</td>
+      <td>Psychological Safety・Dependability・Meaning</td>
+    </tr>
+  </table>
+</div>
+
+<!-- ===== TOC ===== -->
+<div class="toc no-print">
+  <strong>📋 目次</strong>
+  <div class="section-title">授業設計</div>
+  <a href="#schedule">▶ セクション1：授業スケジュールと各回のねらい</a>
+  <a href="#learning-outcomes">▶ セクション2：学習成果・到達目標（EntreComp対応）</a>
+  <div class="section-title">学生用シート</div>
+  <a href="#self-eval-pre">▶ セクション3：事前自己評価シート（第1回記入）</a>
+  <a href="#ws1">▶ セクション4：WS①「課題発見と機会の特定」（第1〜2回）</a>
+  <a href="#ws2">▶ セクション5：WS②「リサーチと価値提案」（第3回）</a>
+  <a href="#ws3">▶ セクション6：WS③「リーダーシップ×チームWellbeing診断」（第4回）</a>
+  <a href="#ws4">▶ セクション7：WS④「施策設計・コンテンツ計画」（第5回）</a>
+  <a href="#ws5">▶ セクション8：WS⑤「中間進捗報告」（第6・9回）</a>
+  <a href="#ws6">▶ セクション9：WS⑥「最終振り返りとこれから」（第11回）</a>
+  <div class="section-title">評価</div>
+  <a href="#self-eval-post">▶ セクション10：事後自己評価シート（第11回記入）</a>
+  <a href="#rubric">▶ セクション11：教員用評価ルーブリック</a>
+</div>
+
+<hr>
+
+<!-- ===== SECTION 1: SCHEDULE ===== -->
+<h2 id="schedule">セクション1：授業スケジュールと各回のねらい</h2>
+
+<div class="card-yellow">
+  <strong>📌 授業コンセプト</strong><br>
+  広島商船高専4年生が「自校の未来の仲間づくり（入学志願者増）」を実課題として、EntreComp・SkillSea・Google re:Workの知見を活用しながらチームで取り組む、11回完結のPBL型授業です。商船三井内航Gとの連携講座（3回）が実務理解の核となります。
+</div>
+
+<table class="schedule-table">
+  <tr>
+    <th style="width:60px;">#</th>
+    <th style="width:90px;">日程</th>
+    <th>授業内容（元スケジュール）</th>
+    <th>EntreComp/SkillSea上のねらい</th>
+    <th>使用シート</th>
+  </tr>
+  <tr>
+    <td class="session-num">①</td>
+    <td>4月13日</td>
+    <td>今回の航海演習の説明　アジャイル</td>
+    <td>
+      <span class="badge badge-blue">機会の特定</span>
+      <span class="badge badge-orange">動機づけ</span><br>
+      授業全体像の把握・チーム編成・アジャイル的思考の導入。「なぜ仲間づくりが必要か？」を問う。
+    </td>
+    <td>事前自己評価 / WS①</td>
+  </tr>
+  <tr class="session-collab">
+    <td class="session-num">②</td>
+    <td>4月14日</td>
+    <td>商船三井内航G連携講座：ふねしるを知る &lt;＋機関科&gt;</td>
+    <td>
+      <span class="badge badge-green">価値の認識</span>
+      <span class="badge badge-blue">リーダーシップ</span><br>
+      現役海運人から「海事キャリアの魅力・実態」を聞き、志願者に伝えるべき価値を整理する。
+    </td>
+    <td>WS①（続き）</td>
+  </tr>
+  <tr>
+    <td class="session-num" style="background:#aaa!important;">休</td>
+    <td>4月20日</td>
+    <td>航海計器Ⅱ授業振替</td>
+    <td colspan="2"><em>本PBL授業なし</em></td>
+  </tr>
+  <tr>
+    <td class="session-num">③</td>
+    <td>4月27日</td>
+    <td>会議：リサーチ</td>
+    <td>
+      <span class="badge badge-blue">情報収集・分析</span>
+      <span class="badge badge-orange">課題の特定</span><br>
+      志願者・中学生・保護者・OBへのリサーチ設計と実施。ターゲット像の言語化。
+    </td>
+    <td>WS②</td>
+  </tr>
+  <tr>
+    <td class="session-num">④</td>
+    <td>5月11日</td>
+    <td>リーダーシップWS</td>
+    <td>
+      <span class="badge badge-green">心理的安全性</span>
+      <span class="badge badge-green">チームWellbeing</span><br>
+      SkillSea L1〜L3（リーダーシップ・チームビルディング）の実践WS。Google Project Aristotle「5条件」をチームで診断。
+    </td>
+    <td>WS③</td>
+  </tr>
+  <tr>
+    <td class="session-num">⑤</td>
+    <td>5月18日</td>
+    <td>経費の考え方 / 会議：コンテンツ組成と計画</td>
+    <td>
+      <span class="badge badge-blue">資源の動員</span>
+      <span class="badge badge-orange">計画・行動</span><br>
+      施策の実現可能性・予算・工数・役割分担を検討し、コンテンツ計画を策定する。
+    </td>
+    <td>WS④</td>
+  </tr>
+  <tr class="session-work">
+    <td class="session-num">⑥</td>
+    <td>5月25日</td>
+    <td>作業日 → 作業進捗報告</td>
+    <td>
+      <span class="badge badge-orange">実行・実装</span><br>
+      各チームが施策の制作・実行を進める。進捗をチーム内で報告し合い、アジャイル的に修正する。
+    </td>
+    <td>WS⑤（中間）</td>
+  </tr>
+  <tr class="session-work">
+    <td class="session-num" style="background:#aaa!important;">休</td>
+    <td>6月1日</td>
+    <td>作業日（授業休）</td>
+    <td colspan="2"><em>自主作業日。チームで連絡・作業を進める。</em></td>
+  </tr>
+  <tr class="session-collab">
+    <td class="session-num">⑦</td>
+    <td>6月2日</td>
+    <td>商船三井内航G連携講座：タンカー（@旭タンカー）&lt;＋機関科&gt;</td>
+    <td>
+      <span class="badge badge-green">多様性の理解</span>
+      <span class="badge badge-blue">コミュニケーション</span><br>
+      タンカー職種の魅力・課題を聞き、施策コンテンツの精度を高める。SkillSea L2文化的多様性との接続。
+    </td>
+    <td>（施策内容の修正・追記）</td>
+  </tr>
+  <tr class="session-work">
+    <td class="session-num">⑧</td>
+    <td>6月8日</td>
+    <td>作業日</td>
+    <td>
+      <span class="badge badge-orange">試作・検証</span><br>
+      成果物（動画・SNS投稿・説明資料等）の仕上げ。SkillSea L4コンフリクト対処を実践で体験。
+    </td>
+    <td>（自由制作）</td>
+  </tr>
+  <tr class="session-review">
+    <td class="session-num">⑨</td>
+    <td>6月15日</td>
+    <td>進捗報告会（＋商船三井さん）</td>
+    <td>
+      <span class="badge badge-blue">コミュニケーション</span>
+      <span class="badge badge-green">価値の伝達</span><br>
+      外部（商船三井）に向けた中間発表。フィードバックをもとに施策を改善する。
+    </td>
+    <td>WS⑤（報告用）</td>
+  </tr>
+  <tr class="session-collab">
+    <td class="session-num">⑩</td>
+    <td>6月16日</td>
+    <td>商船三井内航G連携講座：コンテナ（@井本商運）&lt;＋機関科&gt;</td>
+    <td>
+      <span class="badge badge-green">業界理解の深化</span><br>
+      コンテナ輸送の現場を知り、「自分が4年後に働く姿」を志願者にリアルに伝える言葉を磨く。
+    </td>
+    <td>（施策仕上げ）</td>
+  </tr>
+  <tr>
+    <td class="session-num">⑪</td>
+    <td>6月22日</td>
+    <td>作業日 → Teamsにて提出</td>
+    <td>
+      <span class="badge badge-orange">成果物提出</span><br>
+      最終成果物をTeamsに提出。事後自己評価シートを記入する。
+    </td>
+    <td>事後自己評価</td>
+  </tr>
+  <tr class="session-review">
+    <td class="session-num">⑪</td>
+    <td>6月29日</td>
+    <td>ふりかえりとこれから</td>
+    <td>
+      <span class="badge badge-green">省察・学びの統合</span><br>
+      EntreComp全コンピテンシーを振り返る最終WS。「これから自分はどう行動するか」を宣言する。
+    </td>
+    <td>WS⑥</td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ===== SECTION 2: LEARNING OUTCOMES ===== -->
+<h2 id="learning-outcomes">セクション2：学習成果・到達目標（EntreComp対応）</h2>
+
+<div class="card-blue">
+  <strong>EntreComp 3領域15コンピテンシーのうち、本授業で重点的に扱う領域</strong>
+</div>
+
+<table>
+  <tr>
+    <th>EntreComp 領域</th>
+    <th>コンピテンシー</th>
+    <th>本授業での学習活動</th>
+    <th>評価機会</th>
+  </tr>
+  <tr>
+    <td rowspan="3"><strong>Ⅰ. アイデアと機会</strong><br><em>Ideas &amp; Opportunities</em></td>
+    <td>機会の特定 <em>Spotting opportunities</em></td>
+    <td>なぜ志願者が減るのか？何が魅力として伝わっていないのか？を発見する</td>
+    <td>WS①②</td>
+  </tr>
+  <tr>
+    <td>価値の創造 <em>Creating value</em></td>
+    <td>中学生・保護者・教師にとっての「価値」を再定義し、施策に落とす</td>
+    <td>WS②④</td>
+  </tr>
+  <tr>
+    <td>倫理・持続可能性 <em>Ethical thinking</em></td>
+    <td>「人を大切に育てる」海事教育の価値を施策に反映させる</td>
+    <td>WS③⑥</td>
+  </tr>
+  <tr>
+    <td rowspan="3"><strong>Ⅱ. リソース</strong><br><em>Resources</em></td>
+    <td>自己認識 <em>Self-awareness</em></td>
+    <td>自分の強みとチームへの貢献を把握する（自己評価シート）</td>
+    <td>自己評価</td>
+  </tr>
+  <tr>
+    <td>他者との協働 <em>Working with others</em></td>
+    <td>チームビルディングWS・リーダーシップWS・コンフリクト対処を実践</td>
+    <td>WS③</td>
+  </tr>
+  <tr>
+    <td>資源の動員 <em>Mobilising resources</em></td>
+    <td>商船三井・校内リソース・予算・SNSなどを計画的に活用する</td>
+    <td>WS④</td>
+  </tr>
+  <tr>
+    <td rowspan="3"><strong>Ⅲ. 行動に移す</strong><br><em>Into Action</em></td>
+    <td>計画と管理 <em>Planning &amp; management</em></td>
+    <td>アジャイル的な施策計画を立て、進捗を報告・修正する</td>
+    <td>WS④⑤</td>
+  </tr>
+  <tr>
+    <td>失敗から学ぶ <em>Coping with uncertainty</em></td>
+    <td>中間報告でのフィードバックを受け入れ、施策を修正する</td>
+    <td>WS⑤⑥</td>
+  </tr>
+  <tr>
+    <td>省察と学び <em>Learning through experience</em></td>
+    <td>全11回の学びを振り返り、次の行動を宣言する</td>
+    <td>WS⑥ / 事後自己評価</td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ===== SECTION 3: SELF EVAL PRE ===== -->
+<h2 id="self-eval-pre">セクション3：事前自己評価シート（第①回 4月13日 記入）</h2>
+
+<div class="card">
+  <div class="meta-row">
+    <div class="meta-field">
+      <span class="field-label">氏名（Name）</span>
+      <input class="ws-field" type="text" placeholder="例：山田 太郎">
+    </div>
+    <div class="meta-field">
+      <span class="field-label">学科・クラス</span>
+      <input class="ws-field" type="text" placeholder="例：航海学科 4年A組">
+    </div>
+    <div class="meta-field">
+      <span class="field-label">チーム名</span>
+      <input class="ws-field" type="text" placeholder="後で記入">
+    </div>
+    <div class="meta-field">
+      <span class="field-label">記入日</span>
+      <input class="ws-field" type="text" placeholder="2026年 月 日">
+    </div>
+  </div>
+</div>
+
+<h3>【評価方法】各項目を 1〜4 で自己評価してください</h3>
+<div class="card-yellow">
+  <strong>評価基準（4段階）</strong><br>
+  <strong>4</strong> = すでに自信を持ってできる &nbsp;|&nbsp;
+  <strong>3</strong> = だいたいできる &nbsp;|&nbsp;
+  <strong>2</strong> = 少しできるが不安 &nbsp;|&nbsp;
+  <strong>1</strong> = まだほとんどできない
+</div>
+
+<h4>🟦 領域Ⅰ：アイデアと機会（Ideas &amp; Opportunities）</h4>
+<table>
+  <tr>
+    <th style="width:50%;">評価項目</th>
+    <th>1</th><th>2</th><th>3</th><th>4</th>
+    <th>根拠・エピソード（任意）</th>
+  </tr>
+  <tr>
+    <td>身のまわりの「困りごと・ニーズ」に気づき、チャンスとして捉えることができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>「なぜそうなっているのか？」を複数の視点から考えることができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>自分のアイデアが他者にとってどんな価値があるかを説明できる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>「人を大切にすること」「wellbeing（人の健康・幸福）への配慮」を意識して行動できる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+</table>
+
+<h4>🟦 領域Ⅱ：リソース（Resources）</h4>
+<table>
+  <tr>
+    <th style="width:50%;">評価項目</th>
+    <th>1</th><th>2</th><th>3</th><th>4</th>
+    <th>根拠・エピソード（任意）</th>
+  </tr>
+  <tr>
+    <td>自分の強みと弱みを自分の言葉で説明できる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>チームの中で自分の役割を果たしながら、他のメンバーを支えることができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>困ったとき、誰かに相談したり助けを求めたりすることができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>身のまわりのリソース（人・情報・お金・時間）を計画的に使うことができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+</table>
+
+<h4>🟦 領域Ⅲ：行動に移す（Into Action）</h4>
+<table>
+  <tr>
+    <th style="width:50%;">評価項目</th>
+    <th>1</th><th>2</th><th>3</th><th>4</th>
+    <th>根拠・エピソード（任意）</th>
+  </tr>
+  <tr>
+    <td>計画を立て、期限を守って行動することができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>うまくいかないとき、あきらめずに原因を考えて試し直すことができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>自分の行動や経験から「何を学んだか」を言葉にすることができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>リーダーシップとは何か、を自分の言葉で説明できる（SkillSea L1）</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+</table>
+
+<h4>🟢 Wellbeing・人への投資（SkillSea × Google re:Work）</h4>
+<table>
+  <tr>
+    <th style="width:50%;">評価項目</th>
+    <th>1</th><th>2</th><th>3</th><th>4</th>
+    <th>根拠・エピソード（任意）</th>
+  </tr>
+  <tr>
+    <td>チームの中でミスや失敗を言い出しやすい雰囲気（心理的安全性）を作れている</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+  <tr>
+    <td>自分の仕事・学びが「誰かの役に立っている」と感じることができる</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+    <td><input class="ws-field" type="text" placeholder=""></td>
+  </tr>
+</table>
+
+<div class="card-green" style="margin-top:20px;">
+  <span class="field-label">📝 授業に入るにあたっての自由記述（期待・不安・やりたいこと）</span>
+  <textarea class="ws-textarea" placeholder="この授業でやってみたいこと、心配なこと、4年間で身についたと思う力など、自由に書いてください。"></textarea>
+</div>
+
+<hr>
+
+<!-- ===== SECTION 4: WS1 ===== -->
+<h2 id="ws1">セクション4：WS① 課題発見と機会の特定（第①②回）</h2>
+<p><em>対象：4月13日（①）・4月14日（② 商船三井内航G連携講座「ふねしるを知る」）</em></p>
+
+<div class="card">
+  <div class="meta-row">
+    <div class="meta-field"><span class="field-label">氏名</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">チーム名</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">チームの役割</span><input class="ws-field" type="text" placeholder="例：リーダー・記録係・発表担当 等"></div>
+    <div class="meta-field"><span class="field-label">記入日</span><input class="ws-field" type="text" placeholder="4月 日"></div>
+  </div>
+</div>
+
+<h3>STEP 1：広島商船高専の現状を知る</h3>
+<div class="card-yellow">
+  <strong>問い：「広島商船高専に入学する人が少ない（または減っている）とすれば、なぜだと思う？」</strong><br>
+  まず個人で考えてから、チームで共有しましょう。
+</div>
+<span class="field-label">📝 個人の考え（箇条書きで3つ以上）</span>
+<textarea class="ws-textarea" placeholder="例：・海事の仕事がどんなものか、中学生にはイメージしにくい&#10;・親が「船乗りは危険」と思っている&#10;・学校の場所が遠い・交通が不便&#10;・（他に気づいたこと）"></textarea>
+
+<span class="field-label">📝 チームで出た意見のまとめ（KJ法・付箋等で整理）</span>
+<textarea class="ws-textarea" style="min-height:100px;" placeholder="カテゴリごとにまとめてください（例：情報・イメージ・アクセス・進路・コスト など）"></textarea>
+
+<h3>STEP 2：商船三井連携講座「ふねしるを知る」からの気づき（②4月14日）</h3>
+
+<span class="field-label">🚢 講座で印象に残ったこと（3つ）</span>
+<table>
+  <tr><th>#</th><th>印象に残った内容</th><th>なぜ印象に残ったか？</th><th>志願者に伝えたい度（1〜5）</th></tr>
+  <tr><td>1</td><td><input class="ws-field" type="text"></td><td><input class="ws-field" type="text"></td><td><input class="ws-field" type="text" style="width:60px;"></td></tr>
+  <tr><td>2</td><td><input class="ws-field" type="text"></td><td><input class="ws-field" type="text"></td><td><input class="ws-field" type="text" style="width:60px;"></td></tr>
+  <tr><td>3</td><td><input class="ws-field" type="text"></td><td><input class="ws-field" type="text"></td><td><input class="ws-field" type="text" style="width:60px;"></td></tr>
+</table>
+
+<h3>STEP 3：ターゲットを決める</h3>
+<div class="card-blue">
+  <strong>ターゲット候補（複数選んでもよい）</strong><br>
+  ☐ 中学2〜3年生（本人）　☐ 保護者・家族　☐ 中学校の先生・進路担当　☐ 地域の人・企業　☐ OB/OG
+</div>
+<span class="field-label">📝 なぜそのターゲットを選んだか？（理由）</span>
+<textarea class="ws-textarea" placeholder="例：中学生本人は情報収集をSNSでする世代なので、SNSコンテンツが効果的だと思う。保護者は安全・就職の不安を持ちやすいので、リアルな就職先データや体験談が有効だと思う。"></textarea>
+
+<span class="field-label">📝 ターゲットが「今、何を感じている・困っている」か（共感マップ）</span>
+<table>
+  <tr><th>感じていること</th><th>困っていること</th><th>欲しい情報</th><th>動くきっかけ</th></tr>
+  <tr>
+    <td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td>
+    <td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td>
+    <td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td>
+    <td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ===== SECTION 5: WS2 ===== -->
+<h2 id="ws2">セクション5：WS② リサーチと価値提案（第③回 4月27日）</h2>
+
+<div class="card">
+  <div class="meta-row">
+    <div class="meta-field"><span class="field-label">チーム名</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">リサーチ担当者</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">記入日</span><input class="ws-field" type="text" placeholder="4月27日"></div>
+  </div>
+</div>
+
+<h3>STEP 1：リサーチ計画</h3>
+<table>
+  <tr><th>リサーチ方法</th><th>対象・相手</th><th>聞くこと・調べること</th><th>担当</th><th>期限</th></tr>
+  <tr>
+    <td><input class="ws-field" type="text" placeholder="例：アンケート"></td>
+    <td><input class="ws-field" type="text" placeholder="例：在校生20名"></td>
+    <td><input class="ws-field" type="text" placeholder="例：入学を決めたきっかけ"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text" placeholder="月 日"></td>
+  </tr>
+  <tr>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+  </tr>
+  <tr>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+  </tr>
+</table>
+
+<h3>STEP 2：リサーチ結果のまとめ（実施後に記入）</h3>
+<span class="field-label">📝 発見したこと（驚き・予想外のことを含めて）</span>
+<textarea class="ws-textarea" style="min-height:100px;" placeholder="例：在校生の多くは「学校のホームページ」ではなく「先輩からの口コミ」で知ったと答えた。"></textarea>
+
+<h3>STEP 3：私たちの価値提案（Value Proposition）</h3>
+<div class="card-green">
+  <strong>🟢 価値提案とは？</strong><br>
+  「誰の」「どんな困りごと・欲求に」「どんな方法で」「どんな価値を届けるか」を一言でまとめたもの。EntreCompでいう「Creating Value（価値の創造）」の核心です。
+</div>
+
+<span class="field-label">📝 私たちの価値提案文（1〜2文で）</span>
+<textarea class="ws-textarea" placeholder='例：「将来を迷っている中学3年生が、先輩の本音を動画で見ることで、"自分でも広島商船高専でやっていける"という具体的なイメージを持てるようにする。」'></textarea>
+
+<span class="field-label">📝 この価値提案はターゲットのwellbeingをどう高めるか？（人への投資の観点）</span>
+<textarea class="ws-textarea" placeholder="例：・進路選択の不安を和らげる（情報の非対称性を解消する）&#10;・「自分に向いている」という自己効力感を高める&#10;・入学後のミスマッチを減らし、健全な学校生活につながる"></textarea>
+
+<hr>
+
+<!-- ===== SECTION 6: WS3 ===== -->
+<h2 id="ws3">セクション6：WS③ リーダーシップ × チームWellbeing診断（第④回 5月11日）</h2>
+<p><em>SkillSea L1〜L3（リーダーシップ・チームビルディング）× Google re:Work Project Aristotle</em></p>
+
+<div class="card">
+  <div class="meta-row">
+    <div class="meta-field"><span class="field-label">チーム名</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">今日のリーダー（持ち回りの場合）</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">記入日</span><input class="ws-field" type="text" placeholder="5月11日"></div>
+  </div>
+</div>
+
+<h3>PART A：私のリーダーシップスタイル（個人ワーク）</h3>
+<div class="card-blue">
+  <strong>SkillSea L1 より：状況対応型リーダーシップ（Situational Leadership）</strong><br>
+  リーダーシップには正解が一つではありません。状況・相手・チームの成熟度によって変える必要があります。
+</div>
+
+<span class="field-label">📝 あなたが自然にとりやすいリーダーシップスタイルはどれですか？（1つ選んで○）</span>
+<table>
+  <tr>
+    <th>スタイル</th><th>英語</th><th>特徴</th><th>自分に当てはまる？</th>
+  </tr>
+  <tr>
+    <td>S1：指示型</td><td>Directing</td><td>具体的な指示を明確に出す。何をすべきかを伝える。</td>
+    <td style="text-align:center;">○</td>
+  </tr>
+  <tr>
+    <td>S2：コーチング型</td><td>Coaching</td><td>指示しながら理由を説明し、一緒に考える。</td>
+    <td style="text-align:center;">○</td>
+  </tr>
+  <tr>
+    <td>S3：サポート型</td><td>Supporting</td><td>決定をメンバーに委ね、精神的に支える。</td>
+    <td style="text-align:center;">○</td>
+  </tr>
+  <tr>
+    <td>S4：委任型</td><td>Delegating</td><td>信頼して任せる。必要な時だけ関与する。</td>
+    <td style="text-align:center;">○</td>
+  </tr>
+</table>
+
+<span class="field-label">📝 なぜそのスタイルだと思うか？（経験・エピソードで）</span>
+<textarea class="ws-textarea" placeholder="例：部活でキャプテンをしていたとき、後輩に何をどうやるかを細かく教えたほうがうまくいったから、S1に近いと思う。"></textarea>
+
+<h3>PART B：Google Project Aristotle「チームの5条件」自己診断（チームワーク）</h3>
+<div class="card-green">
+  <strong>🟢 Google re:Work より：最強チームを作る5つの条件</strong><br>
+  Googleが世界最大規模の職場研究（Project Aristotle）で発見した「高パフォーマンスチームの5条件」です。<strong>最も重要なのは①心理的安全性</strong>です。
+</div>
+
+<p><em>チーム全員で、今の自分たちのチームを正直に評価してください（1〜5）。</em></p>
+
+<table>
+  <tr>
+    <th style="width:40%;">条件</th>
+    <th>問い</th>
+    <th>チームの点数<br>（1=低い〜5=高い）</th>
+    <th>改善するためにできること</th>
+  </tr>
+  <tr style="background:#f0faf4;">
+    <td><strong>① 心理的安全性</strong><br><em>Psychological Safety</em></td>
+    <td>失敗やミスを正直に言える。変な意見でも言いやすい雰囲気がある。</td>
+    <td><input class="ws-field" type="text" style="width:60px;" placeholder="1〜5"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td><strong>② 信頼性</strong><br><em>Dependability</em></td>
+    <td>全員が期限を守り、高品質な仕事をしてくれると信頼できる。</td>
+    <td><input class="ws-field" type="text" style="width:60px;" placeholder="1〜5"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td><strong>③ 構造・明確さ</strong><br><em>Structure &amp; Clarity</em></td>
+    <td>目標・役割・期限が全員に明確になっている。</td>
+    <td><input class="ws-field" type="text" style="width:60px;" placeholder="1〜5"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td><strong>④ 仕事の意味</strong><br><em>Meaning of Work</em></td>
+    <td>このプロジェクトが自分にとって意味があると感じている。</td>
+    <td><input class="ws-field" type="text" style="width:60px;" placeholder="1〜5"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td><strong>⑤ 仕事のインパクト</strong><br><em>Impact of Work</em></td>
+    <td>私たちの活動が学校・志願者・社会にとって意味があると信じている。</td>
+    <td><input class="ws-field" type="text" style="width:60px;" placeholder="1〜5"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+</table>
+
+<span class="field-label">📝 チームとして、次の2週間で特に改善したい1点と、そのための具体的アクション</span>
+<textarea class="ws-textarea" placeholder="例：心理的安全性を高めるために、毎回の作業日の最初に5分「今日の調子チェック」（1〜10の数字で各自発表）の時間を設ける。"></textarea>
+
+<h3>PART C：コンフリクト（対立）への備え（SkillSea L5）</h3>
+<span class="field-label">📝 これまでのチーム作業で起きた（または起きそうな）コンフリクトを1つ挙げ、どのTKIモードで対処したか（するか）を書いてください。</span>
+<table>
+  <tr><th>コンフリクトの内容</th><th>使ったTKIモード</th><th>結果・学び</th></tr>
+  <tr>
+    <td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td>
+    <td>
+      <select style="width:100%; padding:6px; border:1px solid #b0c4de; border-radius:4px; font-family:inherit;">
+        <option value="">-- 選択 --</option>
+        <option>Competing（競争）WIN:LOSE</option>
+        <option>Collaborating（協調）WIN:WIN ✅</option>
+        <option>Compromising（妥協）"WIN:WIN"</option>
+        <option>Avoiding（回避）LOSE:LOSE</option>
+        <option>Accommodating（配慮）LOSE:WIN</option>
+      </select>
+    </td>
+    <td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ===== SECTION 7: WS4 ===== -->
+<h2 id="ws4">セクション7：WS④ 施策設計・コンテンツ計画（第⑤回 5月18日）</h2>
+<p><em>経費の考え方 / コンテンツ構成と計画</em></p>
+
+<div class="card">
+  <div class="meta-row">
+    <div class="meta-field"><span class="field-label">チーム名</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">施策タイトル（仮）</span><input class="ws-field" type="text" placeholder="例：「先輩の本音チャンネル」Instagram運営"></div>
+    <div class="meta-field"><span class="field-label">記入日</span><input class="ws-field" type="text" placeholder="5月18日"></div>
+  </div>
+</div>
+
+<h3>STEP 1：施策の概要</h3>
+<table>
+  <tr><th style="width:35%;">項目</th><th>内容</th></tr>
+  <tr><td><strong>施策名（正式）</strong></td><td><input class="ws-field" type="text"></td></tr>
+  <tr><td><strong>ターゲット</strong></td><td><input class="ws-field" type="text" placeholder="誰に？"></td></tr>
+  <tr><td><strong>媒体・手段</strong></td><td><input class="ws-field" type="text" placeholder="例：Instagram / YouTube / 紙のパンフ / オープンキャンパスでの体験 等"></td></tr>
+  <tr><td><strong>届けたいメッセージ（1文）</strong></td><td><input class="ws-field" type="text"></td></tr>
+  <tr>
+    <td><strong>この施策がターゲットのwellbeingを高める点</strong></td>
+    <td><textarea class="ws-textarea" style="min-height:60px;" placeholder="例：進路選択の不安を軽減し、入学後のギャップを減らす。自己効力感を高める。"></textarea></td>
+  </tr>
+</table>
+
+<h3>STEP 2：コンテンツ計画</h3>
+<table>
+  <tr><th>#</th><th>コンテンツ名</th><th>内容・テーマ</th><th>担当</th><th>完成予定日</th><th>使用ツール</th></tr>
+  <tr>
+    <td>1</td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+  </tr>
+</table>
+
+<h3>STEP 3：経費・リソース計画</h3>
+<table>
+  <tr><th>必要なもの</th><th>用途</th><th>費用（円）</th><th>調達方法</th></tr>
+  <tr>
+    <td><input class="ws-field" type="text" placeholder="例：印刷費"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text" placeholder="0"></td>
+    <td><input class="ws-field" type="text" placeholder="例：学校・自己負担・無料ツール"></td>
+  </tr>
+  <tr>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text" placeholder="0"></td>
+    <td><input class="ws-field" type="text"></td>
+  </tr>
+  <tr>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text"></td>
+    <td><input class="ws-field" type="text" placeholder="0"></td>
+    <td><input class="ws-field" type="text"></td>
+  </tr>
+  <tr style="background:#eef4fb;">
+    <td colspan="2"><strong>合計</strong></td>
+    <td><input class="ws-field" type="text" placeholder="0"></td>
+    <td></td>
+  </tr>
+</table>
+
+<span class="field-label">📝 今一番リスクになりそうなことと、その対策</span>
+<textarea class="ws-textarea" placeholder="例：メンバーの一人が試験前に忙しくなりそう → 早めに役割を分散・代替計画を立てる"></textarea>
+
+<hr>
+
+<!-- ===== SECTION 8: WS5 ===== -->
+<h2 id="ws5">セクション8：WS⑤ 進捗報告シート（第⑥回 5月25日 / 第⑨回 6月15日）</h2>
+
+<div class="card">
+  <div class="meta-row">
+    <div class="meta-field"><span class="field-label">チーム名</span><input class="ws-field" type="text"></div>
+    <div class="meta-field"><span class="field-label">報告日</span><input class="ws-field" type="text" placeholder="月 日（第 回）"></div>
+    <div class="meta-field"><span class="field-label">発表者</span><input class="ws-field" type="text"></div>
+  </div>
+</div>
+
+<h3>報告①：進捗状況（3分でまとめる）</h3>
+<table>
+  <tr><th style="width:35%;">項目</th><th>内容（短く・具体的に）</th></tr>
+  <tr><td>✅ 計画通りできたこと</td><td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td></tr>
+  <tr><td>⚠️ 遅れている・うまくいっていないこと</td><td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td></tr>
+  <tr><td>💡 原因と改善策（アジャイル的修正）</td><td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td></tr>
+  <tr><td>📅 次回までの具体的なアクション</td><td><textarea class="ws-textarea" style="min-height:60px;"></textarea></td></tr>
+</table>
+
+<h3>報告②：チームの状態（第⑨回 商船三井外部発表用）</h3>
+<div class="card-green">
+  <strong>🟢 チームのwellbeingチェック</strong>
+</div>
+<table>
+  <tr><th>チェック項目</th><th>1（低）</th><th>2</th><th>3</th><th>4</th><th>5（高）</th></tr>
+  <tr>
+    <td>チーム内でオープンに話せている</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+  </tr>
+  <tr>
+    <td>役割分担が明確で不満がない</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+  </tr>
+  <tr>
+    <td>このプロジェクトに意味・やりがいを感じている</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+  </tr>
+  <tr>
+    <td>バーンアウト（燃え尽き・疲弊）の兆候がない</td>
+    <td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td><td style="text-align:center;">○</td>
+  </tr>
+</table>
+
+<span class="field-label">📝 外部発表（商船三井さん）に向けて、一番伝えたいこと</span>
+<textarea class="ws-textarea" placeholder="例：「私たちは、広島商船高専の海事教育が、船員のwell-beingと安全を支える人材を育てていることを、中学生に伝えたい」"></textarea>
+
+<hr>
+
+<!-- ===== SECTION 9: WS6 ===== -->
+<h2 id="ws6">セクション9：WS⑥ 最終振り返りとこれから（第⑪回 6月29日）</h2>
+
+<div class="card">
+  <div class="meta-row">
+    <div class="meta-field"><span class="field-label">氏名</span><input class="ws-field" type="text"></div>
+    <div class="meta-field"><span class="field-label">チーム名</span><input class="ws-field" type="text"></div>
+    <div class="meta-field"><span class="field-label">記入日</span><input class="ws-field" type="text" placeholder="6月29日"></div>
+  </div>
+</div>
+
+<h3>PART A：プロジェクト全体の振り返り</h3>
+<table>
+  <tr><th style="width:35%;">問い</th><th>あなたの答え</th></tr>
+  <tr>
+    <td>この授業で一番成長したと感じること（1つ選んで、理由も書く）</td>
+    <td>
+      <select style="width:100%; padding:6px; border:1px solid #b0c4de; border-radius:4px; font-family:inherit; margin-bottom:6px;">
+        <option value="">-- 選択 --</option>
+        <option>アイデアを形にする力</option>
+        <option>チームで協働する力</option>
+        <option>人の立場に立って考える力</option>
+        <option>計画・実行・修正する力</option>
+        <option>伝える・発信する力</option>
+        <option>失敗から学ぶ力</option>
+        <option>リーダーシップ・フォロワーシップ</option>
+      </select>
+      <textarea class="ws-textarea" style="min-height:60px;" placeholder="理由・エピソード"></textarea>
+    </td>
+  </tr>
+  <tr>
+    <td>商船三井内航G連携講座（3回）を通じて変わった「海事キャリア」のイメージ</td>
+    <td>
+      <strong>授業前：</strong><textarea class="ws-textarea" style="min-height:50px;"></textarea>
+      <strong>授業後：</strong><textarea class="ws-textarea" style="min-height:50px;"></textarea>
+    </td>
+  </tr>
+  <tr>
+    <td>「人を大切にする・wellbeingに投資する」という視点は、自分の行動に変化をもたらしたか？</td>
+    <td><textarea class="ws-textarea" style="min-height:80px;" placeholder="例：仕事・勉強の場面で、相手の立場や健康を意識するようになった。"></textarea></td>
+  </tr>
+</table>
+
+<h3>PART B：チームへのフィードバック（互いに書き合う）</h3>
+<table>
+  <tr><th>メンバー名</th><th>一番すごいと思ったこと（具体的に）</th><th>次のステップに期待すること</th></tr>
+  <tr>
+    <td><input class="ws-field" type="text"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td><input class="ws-field" type="text"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td><input class="ws-field" type="text"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+</table>
+
+<h3>PART C：私の「これからの宣言」</h3>
+<div class="card-navy">
+  <h4>💬 EntreComp × SkillSea × Google re:Work を学んだ私が、今後の海事キャリアで大切にすること</h4>
+  <p style="color:#cce0f0; font-size:13px; margin-bottom:8px;">この授業のすべてを終えて、あなたが社会人として船に乗るとき、チームを率いるとき、「どんなリーダー・どんな人間でいたいか」を宣言してください。</p>
+</div>
+<textarea class="ws-textarea" style="min-height:120px;" placeholder="例：「私は、すべてのクルーが安心して意見を言える"心理的安全性"の高い船内環境をつくる人間でいたい。SkillSeaで学んだリーダーシップとGoogle Project Aristotleの5条件を忘れず、人への投資を続けるリーダーになる。」"></textarea>
+
+<hr>
+
+<!-- ===== SECTION 10: SELF EVAL POST ===== -->
+<h2 id="self-eval-post">セクション10：事後自己評価シート（第⑪回 6月22〜29日 記入）</h2>
+<p><em>事前評価シート（セクション3）と同じ項目で再評価し、変化を確認します。</em></p>
+
+<div class="card">
+  <div class="meta-row">
+    <div class="meta-field"><span class="field-label">氏名</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">チーム名</span><input class="ws-field" type="text" placeholder=""></div>
+    <div class="meta-field"><span class="field-label">記入日</span><input class="ws-field" type="text" placeholder="6月 日"></div>
+  </div>
+</div>
+
+<div class="card-yellow">
+  <strong>同じ4段階で評価してください：</strong>
+  4=自信を持ってできる / 3=だいたいできる / 2=少しできるが不安 / 1=まだほとんどできない
+</div>
+
+<table>
+  <tr>
+    <th style="width:45%;">評価項目</th>
+    <th colspan="4">事後（1〜4）</th>
+    <th>事前<br>（記入済）</th>
+    <th>変化・成長のエピソード</th>
+  </tr>
+  <tr><td colspan="7" style="background:#eef4fb; font-weight:bold; color:#1F4E78;">領域Ⅰ：アイデアと機会</td></tr>
+  <tr>
+    <td>身のまわりのニーズに気づき、チャンスとして捉えられる</td>
+    <td style="text-align:center;">1</td><td style="text-align:center;">2</td><td style="text-align:center;">3</td><td style="text-align:center;">4</td>
+    <td><input class="ws-field" type="text" style="width:50px;"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td>自分のアイデアが他者にとっての価値を持つと説明できる</td>
+    <td style="text-align:center;">1</td><td style="text-align:center;">2</td><td style="text-align:center;">3</td><td style="text-align:center;">4</td>
+    <td><input class="ws-field" type="text" style="width:50px;"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td>人を大切に・wellbeing配慮を意識して行動できる</td>
+    <td style="text-align:center;">1</td><td style="text-align:center;">2</td><td style="text-align:center;">3</td><td style="text-align:center;">4</td>
+    <td><input class="ws-field" type="text" style="width:50px;"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr><td colspan="7" style="background:#eef4fb; font-weight:bold; color:#1F4E78;">領域Ⅱ：リソース</td></tr>
+  <tr>
+    <td>チームの中で自分の役割を果たしながら他のメンバーを支えられる</td>
+    <td style="text-align:center;">1</td><td style="text-align:center;">2</td><td style="text-align:center;">3</td><td style="text-align:center;">4</td>
+    <td><input class="ws-field" type="text" style="width:50px;"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td>チームに心理的安全性をつくれる</td>
+    <td style="text-align:center;">1</td><td style="text-align:center;">2</td><td style="text-align:center;">3</td><td style="text-align:center;">4</td>
+    <td><input class="ws-field" type="text" style="width:50px;"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr><td colspan="7" style="background:#eef4fb; font-weight:bold; color:#1F4E78;">領域Ⅲ：行動に移す</td></tr>
+  <tr>
+    <td>計画を立て、修正しながら実行できる（アジャイル）</td>
+    <td style="text-align:center;">1</td><td style="text-align:center;">2</td><td style="text-align:center;">3</td><td style="text-align:center;">4</td>
+    <td><input class="ws-field" type="text" style="width:50px;"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+  <tr>
+    <td>経験から「何を学んだか」を言葉にして次に活かせる</td>
+    <td style="text-align:center;">1</td><td style="text-align:center;">2</td><td style="text-align:center;">3</td><td style="text-align:center;">4</td>
+    <td><input class="ws-field" type="text" style="width:50px;"></td>
+    <td><textarea class="ws-textarea" style="min-height:50px;"></textarea></td>
+  </tr>
+</table>
+
+<div class="card-green" style="margin-top:20px;">
+  <span class="field-label">📝 授業を終えての総合的な感想・気づき（自由記述）</span>
+  <textarea class="ws-textarea" style="min-height:100px;" placeholder="この授業で一番変わったこと、驚いたこと、これからに活かしたいことを自由に書いてください。"></textarea>
+</div>
+
+<hr>
+
+<!-- ===== SECTION 11: RUBRIC ===== -->
+<h2 id="rubric">セクション11：教員用評価ルーブリック</h2>
+<p><em>チーム評価（60%）＋個人自己評価の成長度（40%）で構成することを推奨</em></p>
+
+<table>
+  <tr>
+    <th style="width:20%;">評価観点</th>
+    <th style="width:5%;">配点</th>
+    <th class="rubric-4">4：優秀</th>
+    <th class="rubric-3">3：良好</th>
+    <th class="rubric-2">2：基礎</th>
+    <th class="rubric-1">1：要発展</th>
+    <th>対応シート</th>
+  </tr>
+  <tr>
+    <td><strong>①課題発見と<br>価値提案</strong><br><em>EntreComp Ⅰ</em></td>
+    <td>20</td>
+    <td>ターゲットの深い理解に基づく独自の価値提案。wellbeing視点が一貫している。</td>
+    <td>ターゲットとニーズが明確。価値提案に説得力がある。</td>
+    <td>ターゲットは設定されているが、価値提案が抽象的。</td>
+    <td>ターゲットや課題が曖昧。価値提案なし。</td>
+    <td>WS①②</td>
+  </tr>
+  <tr>
+    <td><strong>②施策の実行力<br>と完成度</strong><br><em>EntreComp Ⅲ</em></td>
+    <td>20</td>
+    <td>計画通り（またはそれ以上）に成果物が完成。アジャイル的に修正された痕跡がある。</td>
+    <td>成果物がほぼ完成。計画との差異を説明できる。</td>
+    <td>成果物は未完だが、進捗報告で課題を把握している。</td>
+    <td>成果物がほとんどない。進捗管理ができていない。</td>
+    <td>WS④⑤</td>
+  </tr>
+  <tr>
+    <td><strong>③チームワーク<br>と協働</strong><br><em>SkillSea × Google</em></td>
+    <td>20</td>
+    <td>心理的安全性が高く、全員が主体的に貢献。コンフリクトを建設的に解決した証拠がある。</td>
+    <td>役割分担が明確で、全員が貢献している。</td>
+    <td>一部のメンバーに偏りがあるが、チームとして機能している。</td>
+    <td>特定メンバーへの依存が大きく、チームとして機能していない。</td>
+    <td>WS③⑤</td>
+  </tr>
+  <tr>
+    <td><strong>④コミュニケーション<br>と発信</strong><br><em>SkillSea L4</em></td>
+    <td>20</td>
+    <td>ターゲットに刺さる言葉・表現で、わかりやすく・共感的に発信できている。</td>
+    <td>情報が正確で、全体的にわかりやすい発信ができている。</td>
+    <td>情報は伝わるが、ターゲットへの配慮が弱い。</td>
+    <td>情報が不正確・伝わりにくい。</td>
+    <td>WS②④⑤</td>
+  </tr>
+  <tr>
+    <td><strong>⑤省察と<br>wellbeing配慮</strong><br><em>EntreComp × SkillSea</em></td>
+    <td>20</td>
+    <td>事前→事後の自己評価に明確な成長。「人への投資」「wellbeing」の視点が施策と省察に一貫して反映されている。</td>
+    <td>自己成長を具体的に言語化できている。wellbeing視点の言及がある。</td>
+    <td>振り返りはあるが、表面的。wellbeing言及は少ない。</td>
+    <td>振り返りがほとんどなく、wellbeing視点がない。</td>
+    <td>自己評価 / WS⑥</td>
+  </tr>
+</table>
+
+<div class="card-yellow" style="margin-top:24px;">
+  <strong>📌 教員メモ欄</strong><br>
+  <textarea class="ws-textarea" style="min-height:60px;" placeholder="学期全体の観察・特記事項など"></textarea>
+</div>
+
+<hr>
+<p style="text-align:center; color:#888; font-size:12px; margin-top:32px;">
+  本教材は EntreComp（EU, 2016）・SkillSea EP Leadership（Erasmus+, 2019–2023）・Google re:Work（Project Aristotle / Project Oxygen）の知見をもとに、広島商船高専 4年生向けに作成したものです。<br>
+  授業スケジュール：2026年4月13日〜6月29日（全11回）　商船三井内航G連携講座3回含む
+</p>
+
+</body>
+</html>
